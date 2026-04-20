@@ -1,0 +1,24 @@
+{
+	"name": "RobloxMapProject",
+	"tree": {
+		"$className": "DataModel",
+
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"UnitData": {
+				"$path": "src/ReplicatedStorage/UnitData.lua"
+			}
+		},
+
+		"StarterPlayer": {
+			"$className": "StarterPlayer",
+			"StarterPlayerScripts": {
+				"$className": "StarterPlayerScripts",
+				"MapOrbatClient": {
+					"$className": "LocalScript",
+					"$path": "src/StarterPlayerScripts/MapOrbatClient.client.lua"
+				}
+			}
+		}
+	}
+}
